@@ -14,7 +14,7 @@ You can also click on the planets. Use the left mouse button (LMB) to open an ob
 
 In the menu for the planet we live on, there is an option to select your location. A globe will appear, which you can rotate to place a marker—indicating where you are. Once you have set the marker, the time displayed on the sun will update to reflect the time zone of your chosen country.
 
-<img width="559" height="596" alt="Снимок экрана 2026-12-17 160103" src="https://github.com/user-attachments/assets/130f22d1-1e85-48ba-b972-4d7d34f18cfa" />
+<img width="538" height="580" alt="изображение" src="https://github.com/user-attachments/assets/a822d5b8-b0ae-4618-a96c-b2a752b91e10" />
 
 Planets can also be displayed as widgets (though not all of them). At the moment, not every planet is available as a widget, and there are only three styles to choose from. The first style is just the planet itself. The second style features the planet along with a RAM usage graph. The third style includes the planet along with a CPU usage graph.
 
